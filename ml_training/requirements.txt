@@ -1,0 +1,10 @@
+pandas
+openpyxl
+numpy
+scikit-learn
+scipy
+tensorflow
+torch
+transformers==4.46.3
+datasets
+joblib
